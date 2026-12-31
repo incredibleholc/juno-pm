@@ -4,12 +4,11 @@
 
 ## Prototype link
 
-_The public share URL from your build tool._
+file:///Users/jesseholcomb/Downloads/juno-v2.html
 
 _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
-
+Demonstrates the ability for Juno to summarize the daily changes in a specific Slack channel, and link to Jira with ranked priority.
 _____
