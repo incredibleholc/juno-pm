@@ -2,18 +2,20 @@
 
 ## Problem & user
 
-_The user problem and who has it._
+Juno drafts a ranked list, triggered at 6:00 PM Mountain time, following DST automatically, which summarizes the PEQs created and Slack thread discussions.
 
 ## The harness
 
 | Surface | Specification |
 |---|---|
-| 01 Context | _what Juno gets to see_ |
-| 02 Tools | _the verb list_ |
-| 03 Loop | _turn ceiling and escalation_ |
-| 04 Memory | _what persists, at what scope_ |
-| 05 Permissions | _read … · draft … · write … · send …_ |
-| 06 Verification | _the check before output ships_ |
+| 01 Context | Slack threads and PEQs, plus The Product Strategy One-Pager to contextualize rankings.|
+| 02 Tools | It can draft a PEQ digest, summarizing the past 24 hours requests, and surface that draft in a channel called: #daily-PEQ-digest. It will have access to Jira and Slack. |
+| 03 Loop | One pass per batch of signals.|
+| 04 Memory | Nothing survives currently. It will reset with every 24 hour batch.|
+| 05 Permissions | Drafting is automatic. It can also send me, a PM, as a private, direct, Slack message ping to notify me that the draft is ready for human review.|
+| 06 Verification | Nothing is going to be checked currently.
+
+ |
 
 ## 01 Context · Data Requirements
 
